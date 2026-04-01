@@ -2,7 +2,7 @@
 
 ![yo](assets/yo.png)
 
-Mi nombre es Alfredo Sanzo, me dicen **Alf**. Soy :mortar_board: ingeniero en sistemas de la UTN, y trabajé mucho tiempo en la :computer: industria del software y también formando docentes. :teacher: :teacher: :teacher:. 
+Mi nombre es Alfredo Sanzo, me dicen **Alf**. Soy :mortar_board: ingeniero en sistemas de la UTN, y trabajé mucho tiempo en la :computer: industria del software y también formando docentes. :teacher: :teacher: :teacher:.  Soy miembro del equipo docente de los martes a la noche.
 
 -------
 
